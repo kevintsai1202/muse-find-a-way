@@ -24,7 +24,6 @@ Muse isn't dumb. Its problems cluster in two places:
 - Trying other routes brought in more content — and fabrication showed up twice (quotes that weren't verbatim, comment bodies written from imagination). The v1.2 and v1.3 rules exist because of that: quotes must be verbatim, and if the body text wasn't read, say so.
 - With the skill turned off and the same memory state, retesting the originally failed tasks also passed — the routes that worked had already entered its memory. The skill shows the way the first time; memory keeps it from forgetting.
 - Most everyday tasks it already does well. This skill matters for the "blocked" cases.
-- Full test records, what changed in each version and why: see the video.
 
 ## What it does
 
@@ -61,7 +60,7 @@ Tell Muse: delete the find-a-way skill folder, and remove the "## 想辦法" sec
 
 ## Changelog
 
-- Traditional Chinese edition (2026-12-12, forked from sanshao85/muse-find-a-way):
+- v1.5 Traditional Chinese edition (2026-12-12, forked from sanshao85/muse-find-a-way):
   - Skill content rewritten in Taiwan Traditional Chinese; description in English.
   - `routes.md` now includes commonly used Taiwan websites: social (Threads, IG, FB, Dcard, PTT, Mobile01, Bahamut, PIXNET, vocus), news (CNA, UDN, Liberty Times, China Times, ETtoday, etc.), bookings / delivery / ticketing (inline, EZTABLE, foodpanda, Uber Eats, KKTIX, tixCraft, ibon), shopping and price comparison (Shopee, momo, PChome, feebee, BigGo), and everyday data (data.gov.tw, Central Weather Administration, TRA/THSR, 591, 104).
   - README in Traditional Chinese, plus this English edition `README.en.md`.
